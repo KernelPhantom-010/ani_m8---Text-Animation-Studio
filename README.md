@@ -76,6 +76,3 @@ flutter run -d windows
 - [ ] Audio-video sync for exported files
 - [ ] Additional SFX library / sound picker
 
-## License
-
-Not yet defined.
